@@ -1,0 +1,33 @@
+// add application script
+const digitalScript = document.createElement('script');
+digitalScript.src = 'https://digitalpredictive.cc.apps.bancolombia.com/export/rescue-app.js';
+digitalScript.async = true;
+this.appendChild(digitalScript);
+
+
+// add custom tag app
+this.appendChild(document.createElement('app-digital-predictive'));
+
+// add styles file
+const styleSheetFile = "https://digitalpredictive.cc.apps.bancolombia.com/export/styles.css"
+let head = document.head || document.getElementsByTagName('head')[0]
+let link = document.createElement('link');
+link.type = 'text/css';
+link.rel = 'stylesheet';
+head.prepend(link);
+link.href = styleSheetFile
+
+// add script of genesys
+const genesysScript = document.createElement('script');
+genesysScript.src = 'https://digitalpredictive.cc.apps.bancolombia.com/assets/js/genesys.js';
+genesysScript.async = true;
+this.appendChild(genesysScript);
+
+
+
+
+function appendChild(element) {
+  setTimeout(() => { document.body.appendChild(element); }, 1000);
+}
+
+
